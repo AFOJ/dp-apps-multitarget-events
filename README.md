@@ -1,16 +1,16 @@
 <div align="center">
-  <a target="_blank" href=""><img src="https://img.shields.io/github/contributors/deskproapps/app-template-vite.svg?style=for-the-badge" alt="Contributors" /></a>
-  <a target="_blank" href="https://github.com/deskproapps/app-template-vite/issues"><img src="https://img.shields.io/github/issues/deskproapps/app-template-vite.svg?style=for-the-badge" alt="Issues" /></a>
-  <a target="_blank" href="https://github.com/deskproapps/app-template-vite/blob/master/LICENSE.md"><img src="https://img.shields.io/github/license/deskproapps/app-template-vite.svg?style=for-the-badge" alt="MIT License" /></a>
-  <a target="_blank" href="https://github.com/deskproapps/app-template-vite/releases"><img src="https://img.shields.io/github/v/release/deskproapps/app-template-vite?style=for-the-badge" alt="GitHub Release" /></a>
+  <a target="_blank" href=""><img src="https://img.shields.io/github/contributors/AFOJ/dp-apps-multitarget-events.svg?style=for-the-badge" alt="Contributors" /></a>
+  <a target="_blank" href="https://github.com/AFOJ/dp-apps-multitarget-events/issues"><img src="https://img.shields.io/github/issues/AFOJ/dp-apps-multitarget-events.svg?style=for-the-badge" alt="Issues" /></a>
+  <a target="_blank" href="https://github.com/AFOJ/dp-apps-multitarget-events/blob/master/LICENSE.md"><img src="https://img.shields.io/github/license/AFOJ/dp-apps-multitarget-events.svg?style=for-the-badge" alt="MIT License" /></a>
+  <a target="_blank" href="https://github.com/AFOJ/dp-apps-multitarget-events/releases"><img src="https://img.shields.io/github/v/release/AFOJ/dp-apps-multitarget-events?style=for-the-badge" alt="GitHub Release" /></a>
   <a target="_blank" href="https://www.linkedin.com/company/deskpro"><img src="https://img.shields.io/badge/-LinkedIn-black.svg?style=for-the-badge&logo=linkedin&colorB=555" alt="LinkedIn" /></a>
 
   <img src="readme.svg">
 </div>
 
 <div align="center">
-  <h1>Deskpro App Template</h1>
-  <p>Template for Deskpro apps built with Vite</p>
+  <h1>Multi-Target Events</h1>
+  <p>Trigger events across multiple targets/tabs/windows in Deskpro Apps</p>
   <a href="https://support.deskpro.com/ga/guides/developers/anatomy-of-an-app" target="_blank">Deskpro Apps Documentation</a>
   <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>
   <a href="./SETUP.md" target="_blank">App Setup Guide</a>
@@ -23,7 +23,7 @@
 <!-- ![Screenshot of the App](./docs/readme/app-screenshot.png) -->
 
 ## **About the app**
-Add information about the app/third party here.
+This is a standalone proof-of-concept (PoC) designed to explore and validate a modern, robust pattern for multi target and cross-tab/cross-window communication in a Deskpro app built with [React](https://react.dev/). It implements the browser's native `BroadcastChannel` API to broadcast key application events (such as `LOGIN` and `LOGOUT`) reliably across all open instances of the application. The goal is to demonstrate a cleaner, self-cleaning solution that is superior to older methods like synchronizing state via `localStorage`.
 
 ## **Setting up the app in Deskpro**
 You can follow our [setup guide](./SETUP.md) for a step-by-step guide to setting up the app in Deskpro.
@@ -59,10 +59,10 @@ To run this project locally:
 
  ```bash
 # Clone the repository
-git clone https://github.com/DeskproApps/app-template-vite.git
+git clone https://github.com/AFOJ/dp-apps-multitarget-events.git
 
 # Change to the project directory
-cd app-template-vite
+cd dp-apps-multitarget-events
 
 # Install dependencies
 pnpm install
@@ -90,7 +90,7 @@ Every app deployment requires that the version property in the `manifest.json` f
 * Major versions, i.e. 2.0.0, are incremented if you add the major-version GitHub label to your PR
 
 ## Top contributors
-[![Contributors](https://contrib.rocks/image?repo=deskproapps/app-template-vite)](https://github.com/deskproapps/app-template-vite/graphs/contributors)
+[![Contributors](https://contrib.rocks/image?repo=AFOJ/dp-apps-multitarget-events)](https://github.com/AFOJ/dp-apps-multitarget-events/graphs/contributors)
 
 
 ## License

@@ -18,10 +18,3 @@ jobs:
     permissions:
       contents: write
       pull-requests: read
-
-  release:
-    uses: ./.github/workflows/subworkflow-release.yml
-    secrets: inherit
-    needs: [build_and_tag]
-    permissions:
-      contents: write

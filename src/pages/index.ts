@@ -1,1 +1,2 @@
-export { Main } from "./Main";
+export { default as LoginPage } from "./login";
+export { default as ViewPage } from "./view";

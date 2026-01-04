@@ -1,4 +1,4 @@
-My App Setup Instructions
+Multi Target Events App Setup Instructions
 ===
 
-TODO: Write setup instructions
+Just click install

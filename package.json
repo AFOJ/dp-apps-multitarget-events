@@ -1,17 +1,17 @@
 {
-  "name": "horizon-vite-app-template",
+  "name": "multitarget-events-app",
   "version": "0.0.0",
   "license": "BSD-3-Clause",
   "scripts": {
     "start": "vite",
-    "build": "rm -rf ./dist/ && tsc && vite build",
+    "build": "rimraf ./dist && tsc && vite build",
     "build:package": "pnpm run build && pnpm run package",
-    "package": "rm -rf ./build/ && node ./bin/package.js",
+    "package": "rimraf ./build/ && node ./bin/package.js",
     "serve": "vite preview",
     "lint": "eslint --max-warnings 0 --ext ts,tsx ./src",
-    "test": "cross-env NODE_OPTIONS=--max-old-space-size=1024 jest --maxWorkers=75%",
-    "test:watch": "cross-env NODE_OPTIONS=--max-old-space-size=1024 jest --maxWorkers=75% --watch",
-    "test:coverage": "cross-env NODE_OPTIONS=--max-old-space-size=1024 jest --maxWorkers=75% --coverage",
+    "test": "cross-env NODE_OPTIONS=--max-old-space-size=1024 jest --maxWorkers=75% --passWithNoTests",
+    "test:watch": "cross-env NODE_OPTIONS=--max-old-space-size=1024 jest --maxWorkers=75% --watch --passWithNoTests",
+    "test:coverage": "cross-env NODE_OPTIONS=--max-old-space-size=1024 jest --maxWorkers=75% --coverage --passWithNoTests",
     "bumpManifestVer": "node ./bin/bumpManifestVer.js"
   },
   "dependencies": {
@@ -25,6 +25,7 @@
     "react-dom": "^18.3.1",
     "react-is": "^18.3.1",
     "react-router-dom": "^6.30.1",
+    "rimraf": "^6.1.2",
     "styled-components": "^6.1.19"
   },
   "devDependencies": {
