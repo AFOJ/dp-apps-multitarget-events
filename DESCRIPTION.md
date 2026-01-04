@@ -1,4 +1,4 @@
-My App
+Multi target events
 ======
 
-@todo: add a description that will appear alongside your app in Deskpro admin
+Trying out handling events across multiple targets,

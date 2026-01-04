@@ -1,10 +1,9 @@
 import { Routes, Route } from "react-router-dom";
-import { Main } from "@/pages";
 
 const App = () => {
   return (
     <Routes>
-      <Route index element={<Main />} />
+      <Route index element={<>Hello World</>} />
     </Routes>
   );
 }
